@@ -15,9 +15,15 @@ public class OrderItem {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    @Column(name = "product_id")
     private Long productId;
+
+    @Column(name = "product_name")
     private String productName;
+
     private Integer quantity;
+
     private String category;
+
     private BigDecimal price; // snapshot price
 }

@@ -17,15 +17,19 @@ public class Order {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(unique = true, nullable = false)
+    @Column(name = "orderNumber", unique = true, nullable = false)
     private String orderNumber;
 
+    @Column(name = "customerName")
     private String customerName;
 
+    @Column(name = "phoneNumber")
     private String phoneNumber;
 
+    @Column(name = "total")
     private BigDecimal total;
 
+    @Column(name = "createdAt")
     private LocalDateTime createdAt = LocalDateTime.now();
 
     @OneToMany(cascade = CascadeType.ALL)
